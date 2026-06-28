@@ -26,11 +26,10 @@ SELECT
 FROM WeeklySales;
 """
 
-# 3. Read the SQL results directly into a Pandas DataFrame
 df_weekly = pd.read_sql_query(query, conn)
 conn.close()
 
-# 4. Preview the clean, aggregated time-series data
+
 print("--- Extracted Weekly Demand for Item 1 at Store 1 ---")
 print(df_weekly.head(15))
 
